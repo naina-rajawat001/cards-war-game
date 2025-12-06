@@ -7,9 +7,19 @@
     <title>Card War Game</title>
 </head>
 <body>
+    <div class="top">
+        <button class="get-card" id="get-card">New Deck</button>
+        <p id="remaining-cards"></p>  
+    </div>
     
-
-    <button id="get-card">NEW CArd</button>
+    <h2 id="winner-declaration">Game of War</h2>
+    <div class="card-images" id="card-images">
+        <h3 id="computer-score">score: 0</h3>
+        <output class="image-placeholder" id="card1"></output>
+        <output class="image-placeholder" id="card2"></output>
+        <h3 id="user-score">score: 0</h3>
+    </div>
+    <button class="draw-card" id="draw-card">Draw</button>
     <script src="/script.js"></script>
 </body>
 </html>

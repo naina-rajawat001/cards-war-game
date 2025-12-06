@@ -1,0 +1,76 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    background-image: url("/table.png");
+    background-size: cover;
+    font-family: "Exo 2", sans-serif;
+    height: 100vh;
+}
+
+body, 
+.card-images {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+button {
+    background-color: #FFF100;
+    cursor: pointer;
+    border: none;
+}
+
+.get-card {
+    align-self: flex-start;
+    padding: 5px;
+}
+
+.draw-card {
+    width: 100%;
+    font-size: 1.2em;
+    padding: 5px;
+}
+
+
+
+
+
+.image-placeholder {
+    border: 1px solid black;
+    border-radius: 5px;
+    height: 120px;
+    width: calc(120px * 5 / 7);
+}
+
+
+.img {
+    width: 100%;
+    height: 100%;
+}
+
+#card1 {
+    margin-bottom: 50px;
+}
+
+p {
+    font-size: large;
+    font-weight: 900;
+}
+
+.top {
+    display: flex;
+    align-self: flex-start;
+}
+
+.top p {
+    margin-top: 0;
+    margin-left: 20px;
+}
+
+.disabled {
+    box-shadow: 0 0 50px #ff0000;
+    margin: 20px;
+    cursor: not-allowed;
+}
